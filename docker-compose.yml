@@ -23,7 +23,7 @@ x-backend-app-environment: &x-backend-app-environment
 services:
   cache:
     container_name: cache
-    image: redis:7-alpine
+    image: redis:8-alpine
     volumes: 
       - cache:/data
     ports:
